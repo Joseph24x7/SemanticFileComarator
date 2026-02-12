@@ -4,6 +4,8 @@ import com.filecomparator.model.FileComparisonResult;
 import com.filecomparator.model.FolderComparisonResult;
 import lombok.NonNull;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
+import org.springframework.core.task.VirtualThreadTaskExecutor;
 import org.springframework.stereotype.Service;
 import org.springframework.validation.annotation.Validated;
 
@@ -11,7 +13,10 @@ import java.io.IOException;
 import java.nio.file.*;
 import java.nio.file.attribute.BasicFileAttributes;
 import java.util.*;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.atomic.AtomicInteger;
 
+@Slf4j
 @Service
 @Validated
 @RequiredArgsConstructor
@@ -19,6 +24,7 @@ public class FolderComparisonService {
 
     private final JsonComparatorService jsonComparator;
     private final XmlComparatorService xmlComparator;
+    private final VirtualThreadTaskExecutor virtualThreadTaskExecutor;
 
     public FolderComparisonResult compareFolders(String folder1Path, String folder2Path) throws IOException {
         Path path1 = Paths.get(folder1Path);
@@ -44,48 +50,70 @@ public class FolderComparisonService {
         allRelativePaths.addAll(filesInFolder1.keySet());
         allRelativePaths.addAll(filesInFolder2.keySet());
 
-        int identical = 0, different = 0, missing = 0, error = 0;
+        AtomicInteger identical = new AtomicInteger();
+        AtomicInteger different = new AtomicInteger();
+        AtomicInteger missing = new AtomicInteger();
+        AtomicInteger error = new AtomicInteger();
+
+        List<CompletableFuture<Void>> futures = new ArrayList<>();
 
         for (String relativePath : allRelativePaths) {
-            Path file1 = filesInFolder1.get(relativePath);
-            Path file2 = filesInFolder2.get(relativePath);
 
-            FileComparisonResult fileResult = new FileComparisonResult();
-            fileResult.setFileName(relativePath);
+            CompletableFuture<Void> future =
+                    CompletableFuture.runAsync(() -> processFile(relativePath, filesInFolder1, filesInFolder2, identical, missing, different, error, result),
+                            virtualThreadTaskExecutor);
 
-            if (file1 == null) {
-                fileResult.setStatus(FileComparisonResult.ComparisonStatus.MISSING_IN_FOLDER1);
-                missing++;
-            } else if (file2 == null) {
-                fileResult.setStatus(FileComparisonResult.ComparisonStatus.MISSING_IN_FOLDER2);
-                missing++;
-            } else {
-                try {
-                    compareFiles(file1, file2, fileResult);
-                    if (fileResult.getStatus() == FileComparisonResult.ComparisonStatus.IDENTICAL) {
-                        identical++;
-                    } else if (fileResult.getStatus() == FileComparisonResult.ComparisonStatus.DIFFERENT) {
-                        different++;
-                    } else if (fileResult.getStatus() == FileComparisonResult.ComparisonStatus.ERROR) {
-                        error++;
-                    }
-                } catch (Exception e) {
-                    fileResult.setStatus(FileComparisonResult.ComparisonStatus.ERROR);
-                    fileResult.setErrorMessage(e.getMessage());
-                    error++;
-                }
-            }
+            futures.add(future);
 
-            result.addResult(fileResult);
         }
 
+        CompletableFuture.allOf(futures.toArray(new CompletableFuture[0])).join();
+
         result.setTotalFiles(allRelativePaths.size());
-        result.setIdenticalFiles(identical);
-        result.setDifferentFiles(different);
-        result.setMissingFiles(missing);
-        result.setErrorFiles(error);
+        result.setIdenticalFiles(identical.get());
+        result.setDifferentFiles(different.get());
+        result.setMissingFiles(missing.get());
+        result.setErrorFiles(error.get());
 
         return result;
+    }
+
+    private void processFile(String relativePath, Map<String, Path> filesInFolder1, Map<String, Path> filesInFolder2, AtomicInteger identical,
+                             AtomicInteger missing, AtomicInteger different, AtomicInteger error, FolderComparisonResult result) {
+
+        log.info("Thread: {}", Thread.currentThread());
+
+        Path file1 = filesInFolder1.get(relativePath);
+        Path file2 = filesInFolder2.get(relativePath);
+
+        FileComparisonResult fileResult = new FileComparisonResult();
+        fileResult.setFileName(relativePath);
+
+        if (file1 == null) {
+            fileResult.setStatus(FileComparisonResult.ComparisonStatus.MISSING_IN_FOLDER1);
+            missing.getAndIncrement();
+        } else if (file2 == null) {
+            fileResult.setStatus(FileComparisonResult.ComparisonStatus.MISSING_IN_FOLDER2);
+            missing.getAndIncrement();
+        } else {
+            try {
+                compareFiles(file1, file2, fileResult);
+                switch (fileResult.getStatus()) {
+                    case IDENTICAL -> identical.getAndIncrement();
+                    case DIFFERENT -> different.getAndIncrement();
+                    case ERROR -> error.getAndIncrement();
+                    default -> {
+                    }
+                }
+            } catch (Exception e) {
+                fileResult.setStatus(FileComparisonResult.ComparisonStatus.ERROR);
+                fileResult.setErrorMessage(e.getMessage());
+                error.getAndIncrement();
+            }
+        }
+
+        result.addResult(fileResult);
+
     }
 
     private Map<String, Path> getAllFiles(Path folder) throws IOException {
@@ -108,12 +136,10 @@ public class FolderComparisonService {
     private void compareFiles(Path file1, Path file2, FileComparisonResult result) throws Exception {
         String fileName = file1.getFileName().toString().toLowerCase();
 
-        if (fileName.endsWith(".json")) {
-            compareJsonFiles(file1, file2, result);
-        } else if (fileName.endsWith(".xml")) {
-            compareXmlFiles(file1, file2, result);
-        } else {
-            compareBinaryFiles(file1, file2, result);
+        switch (fileName) {
+            case String s when s.endsWith(".json") -> compareJsonFiles(file1, file2, result);
+            case String s when s.endsWith(".xml") -> compareXmlFiles(file1, file2, result);
+            default -> compareBinaryFiles(file1, file2, result);
         }
     }
 

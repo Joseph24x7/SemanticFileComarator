@@ -5,8 +5,20 @@ spring:
     multipart:
       max-file-size: 500MB
       max-request-size: 500MB
-
 server:
   port: 8080
   servlet:
     context-path: /
+logging:
+  level:
+    root: INFO
+    com.filecomparator: DEBUG
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} - %msg%n"
+    file: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
+  file:
+    name: logs/file-comparator.log
+  logback:
+    rollingpolicy:
+      max-file-size: 10MB
+      max-history: 30

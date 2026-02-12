@@ -18,12 +18,6 @@ public class FileComparisonResult {
         this.differences = new ArrayList<>();
     }
 
-    public FileComparisonResult(String fileName, ComparisonStatus status) {
-        this.fileName = fileName;
-        this.status = status;
-        this.differences = new ArrayList<>();
-    }
-
     public void addDifference(String difference) {
         this.differences.add(difference);
     }
