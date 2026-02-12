@@ -1,0 +1,502 @@
+<?xml version="1.0" ?>
+<catalog>
+  <product id="PROD31667">
+    <name>Adapter</name>
+    <category>Accessories</category>
+    <price currency="USD">722.13</price>
+    <stock>265</stock>
+    <supplier>Supplier C</supplier>
+    <rating max="5.0">4.2</rating>
+    <reviews>458</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>eco-friendly</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD31640">
+    <name>Laptop</name>
+    <category>Electronics</category>
+    <price currency="USD">224.41</price>
+    <stock>147</stock>
+    <supplier>Supplier G</supplier>
+    <rating max="5.0">3.8</rating>
+    <reviews>404</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>sale</tag>
+      <tag>trending</tag>
+      <tag>popular</tag>
+      <tag>new</tag>
+    </tags>
+  </product>
+  <product id="PROD65354">
+    <name>Switch</name>
+    <category>Office Supplies</category>
+    <price currency="USD">573.91</price>
+    <stock>379</stock>
+    <supplier>Supplier A</supplier>
+    <rating max="5.0">3.3</rating>
+    <reviews>717</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">36</warranty>
+    <tags>
+      <tag>eco-friendly</tag>
+      <tag>premium</tag>
+      <tag>new</tag>
+      <tag>sale</tag>
+    </tags>
+  </product>
+  <product id="PROD58013">
+    <name>Speaker</name>
+    <category>Accessories</category>
+    <price currency="USD">564.44</price>
+    <stock>167</stock>
+    <supplier>Supplier A</supplier>
+    <rating max="5.0">3.4</rating>
+    <reviews>305</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>sale</tag>
+      <tag>trending</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD11248">
+    <name>Mouse</name>
+    <category>Electronics</category>
+    <price currency="USD">712.91</price>
+    <stock>493</stock>
+    <supplier>Supplier C</supplier>
+    <rating max="5.0">4.3</rating>
+    <reviews>416</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>sale</tag>
+      <tag>trending</tag>
+    </tags>
+  </product>
+  <product id="PROD18032">
+    <name>Cable</name>
+    <category>Accessories</category>
+    <price currency="USD">50.0</price>
+    <stock>68</stock>
+    <supplier>Supplier A</supplier>
+    <rating max="5.0">3.8</rating>
+    <reviews>966</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>premium</tag>
+      <tag>eco-friendly</tag>
+      <tag>popular</tag>
+      <tag>new</tag>
+    </tags>
+  </product>
+  <product id="PROD15178">
+    <name>Chair</name>
+    <category>Furniture</category>
+    <price currency="USD">613.34</price>
+    <stock>449</stock>
+    <supplier>Supplier F</supplier>
+    <rating max="5.0">3.5</rating>
+    <reviews>61</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">36</warranty>
+    <tags>
+      <tag>trending</tag>
+      <tag>popular</tag>
+      <tag>eco-friendly</tag>
+    </tags>
+  </product>
+  <product id="PROD94269">
+    <name>Microphone</name>
+    <category>Accessories</category>
+    <price currency="USD">38.18</price>
+    <stock>334</stock>
+    <supplier>Supplier G</supplier>
+    <rating max="5.0">4.0</rating>
+    <reviews>890</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>sale</tag>
+    </tags>
+  </product>
+  <product id="PROD42237">
+    <name>Laptop</name>
+    <category>Electronics</category>
+    <price currency="USD">740.65</price>
+    <stock>444</stock>
+    <supplier>Supplier E</supplier>
+    <rating max="5.0">3.7</rating>
+    <reviews>849</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">36</warranty>
+    <tags>
+      <tag>popular</tag>
+      <tag>premium</tag>
+    </tags>
+  </product>
+  <product id="PROD15360">
+    <name>Monitor</name>
+    <category>Electronics</category>
+    <price currency="USD">709.9</price>
+    <stock>211</stock>
+    <supplier>Supplier G</supplier>
+    <rating max="5.0">4.7</rating>
+    <reviews>649</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>trending</tag>
+      <tag>popular</tag>
+      <tag>sale</tag>
+      <tag>premium</tag>
+    </tags>
+  </product>
+  <product id="PROD81263">
+    <name>Router</name>
+    <category>Furniture</category>
+    <price currency="USD">96.51</price>
+    <stock>272</stock>
+    <supplier>Supplier D</supplier>
+    <rating max="5.0">4.0</rating>
+    <reviews>456</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>popular</tag>
+      <tag>new</tag>
+      <tag>premium</tag>
+    </tags>
+  </product>
+  <product id="PROD84796">
+    <name>Switch</name>
+    <category>Office Supplies</category>
+    <price currency="USD">750.5</price>
+    <stock>298</stock>
+    <supplier>Supplier B</supplier>
+    <rating max="5.0">4.2</rating>
+    <reviews>685</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>sale</tag>
+    </tags>
+  </product>
+  <product id="PROD50598">
+    <name>Laptop</name>
+    <category>Office Supplies</category>
+    <price currency="USD">883.24</price>
+    <stock>25</stock>
+    <supplier>Supplier D</supplier>
+    <rating max="5.0">4.3</rating>
+    <reviews>287</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>eco-friendly</tag>
+      <tag>trending</tag>
+      <tag>sale</tag>
+    </tags>
+  </product>
+  <product id="PROD30410">
+    <name>Charger</name>
+    <category>Accessories</category>
+    <price currency="USD">136.41</price>
+    <stock>438</stock>
+    <supplier>Supplier A</supplier>
+    <rating max="5.0">4.1</rating>
+    <reviews>258</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>popular</tag>
+      <tag>sale</tag>
+    </tags>
+  </product>
+  <product id="PROD46965">
+    <name>Cable</name>
+    <category>Office Supplies</category>
+    <price currency="USD">903.19</price>
+    <stock>48</stock>
+    <supplier>Supplier F</supplier>
+    <rating max="5.0">4.5</rating>
+    <reviews>277</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">36</warranty>
+    <tags>
+      <tag>eco-friendly</tag>
+      <tag>sale</tag>
+      <tag>premium</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD56654">
+    <name>Monitor</name>
+    <category>Accessories</category>
+    <price currency="USD">348.3</price>
+    <stock>346</stock>
+    <supplier>Supplier C</supplier>
+    <rating max="5.0">4.7</rating>
+    <reviews>793</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>trending</tag>
+      <tag>premium</tag>
+      <tag>popular</tag>
+      <tag>new</tag>
+    </tags>
+  </product>
+  <product id="PROD39476">
+    <name>Battery</name>
+    <category>Furniture</category>
+    <price currency="USD">306.12</price>
+    <stock>232</stock>
+    <supplier>Supplier F</supplier>
+    <rating max="5.0">3.6</rating>
+    <reviews>753</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>premium</tag>
+      <tag>sale</tag>
+      <tag>eco-friendly</tag>
+      <tag>trending</tag>
+    </tags>
+  </product>
+  <product id="PROD94565">
+    <name>Mouse</name>
+    <category>Electronics</category>
+    <price currency="USD">397.19</price>
+    <stock>273</stock>
+    <supplier>Supplier D</supplier>
+    <rating max="5.0">3.7</rating>
+    <reviews>817</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>eco-friendly</tag>
+      <tag>trending</tag>
+      <tag>premium</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD92992">
+    <name>Monitor</name>
+    <category>Electronics</category>
+    <price currency="USD">831.9</price>
+    <stock>456</stock>
+    <supplier>Supplier B</supplier>
+    <rating max="5.0">3.4</rating>
+    <reviews>861</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">36</warranty>
+    <tags>
+      <tag>premium</tag>
+      <tag>eco-friendly</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD33842">
+    <name>Battery</name>
+    <category>Office Supplies</category>
+    <price currency="USD">939.34</price>
+    <stock>487</stock>
+    <supplier>Supplier D</supplier>
+    <rating max="5.0">3.7</rating>
+    <reviews>79</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>trending</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD12298">
+    <name>Webcam</name>
+    <category>Electronics</category>
+    <price currency="USD">599.27</price>
+    <stock>152</stock>
+    <supplier>Supplier B</supplier>
+    <rating max="5.0">4.0</rating>
+    <reviews>658</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>premium</tag>
+      <tag>sale</tag>
+      <tag>trending</tag>
+    </tags>
+  </product>
+  <product id="PROD45358">
+    <name>Webcam</name>
+    <category>Accessories</category>
+    <price currency="USD">498.55</price>
+    <stock>233</stock>
+    <supplier>Supplier D</supplier>
+    <rating max="5.0">3.1</rating>
+    <reviews>125</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>eco-friendly</tag>
+      <tag>premium</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD46692">
+    <name>Keyboard</name>
+    <category>Accessories</category>
+    <price currency="USD">218.64</price>
+    <stock>104</stock>
+    <supplier>Supplier G</supplier>
+    <rating max="5.0">3.5</rating>
+    <reviews>472</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">36</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>premium</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD11669">
+    <name>Charger</name>
+    <category>Office Supplies</category>
+    <price currency="USD">235.68</price>
+    <stock>10</stock>
+    <supplier>Supplier A</supplier>
+    <rating max="5.0">3.9</rating>
+    <reviews>87</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>popular</tag>
+      <tag>premium</tag>
+    </tags>
+  </product>
+  <product id="PROD38561">
+    <name>Chair</name>
+    <category>Electronics</category>
+    <price currency="USD">696.25</price>
+    <stock>90</stock>
+    <supplier>Supplier C</supplier>
+    <rating max="5.0">3.9</rating>
+    <reviews>152</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD39618">
+    <name>Monitor</name>
+    <category>Accessories</category>
+    <price currency="USD">636.31</price>
+    <stock>324</stock>
+    <supplier>Supplier A</supplier>
+    <rating max="5.0">3.5</rating>
+    <reviews>363</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>popular</tag>
+      <tag>sale</tag>
+    </tags>
+  </product>
+  <product id="PROD40531">
+    <name>Charger</name>
+    <category>Office Supplies</category>
+    <price currency="USD">774.09</price>
+    <stock>136</stock>
+    <supplier>Supplier D</supplier>
+    <rating max="5.0">3.6</rating>
+    <reviews>33</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>premium</tag>
+      <tag>new</tag>
+      <tag>trending</tag>
+      <tag>eco-friendly</tag>
+    </tags>
+  </product>
+  <product id="PROD28387">
+    <name>Chair</name>
+    <category>Accessories</category>
+    <price currency="USD">685.19</price>
+    <stock>227</stock>
+    <supplier>Supplier F</supplier>
+    <rating max="5.0">4.4</rating>
+    <reviews>9</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">12</warranty>
+    <tags>
+      <tag>sale</tag>
+      <tag>popular</tag>
+      <tag>new</tag>
+    </tags>
+  </product>
+  <product id="PROD88396">
+    <name>Microphone</name>
+    <category>Furniture</category>
+    <price currency="USD">680.38</price>
+    <stock>172</stock>
+    <supplier>Supplier C</supplier>
+    <rating max="5.0">5.0</rating>
+    <reviews>958</reviews>
+    <availability>out-of-stock</availability>
+    <warranty unit="months">6</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>eco-friendly</tag>
+      <tag>popular</tag>
+      <tag>trending</tag>
+    </tags>
+  </product>
+  <product id="PROD20940">
+    <name>Chair</name>
+    <category>Furniture</category>
+    <price currency="USD">270.74</price>
+    <stock>448</stock>
+    <supplier>Supplier C</supplier>
+    <rating max="5.0">4.6</rating>
+    <reviews>174</reviews>
+    <availability>in-stock</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>trending</tag>
+      <tag>sale</tag>
+      <tag>popular</tag>
+    </tags>
+  </product>
+  <product id="PROD29504">
+    <name>Switch</name>
+    <category>Office Supplies</category>
+    <price currency="USD">950.2</price>
+    <stock>21</stock>
+    <supplier>Supplier E</supplier>
+    <rating max="5.0">3.4</rating>
+    <reviews>383</reviews>
+    <availability>pre-order</availability>
+    <warranty unit="months">24</warranty>
+    <tags>
+      <tag>new</tag>
+      <tag>sale</tag>
+      <tag>trending</tag>
+    </tags>
+  </product>
+</catalog>

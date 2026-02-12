@@ -1,0 +1,400 @@
+{
+  "users": [
+    {
+      "id": 6996,
+      "name": "Emily Lopez",
+      "email": "user364@example.com",
+      "age": 24,
+      "city": "New York",
+      "country": "Australia",
+      "department": "Engineering",
+      "salary": 119106,
+      "is_active": false,
+      "join_date": "2020-08-02",
+      "skills": [
+        "Python",
+        "Docker",
+        "Java",
+        "JavaScript",
+        "AWS",
+        "React"
+      ],
+      "performance_rating": 4.13
+    },
+    {
+      "id": 4429,
+      "name": "James Thomas",
+      "email": "user717@example.com",
+      "age": 44,
+      "city": "Houston",
+      "country": "India",
+      "department": "Support",
+      "salary": 133207,
+      "is_active": true,
+      "join_date": "2023-05-10",
+      "skills": [
+        "JavaScript",
+        "React",
+        "SQL",
+        "Python",
+        "Node.js",
+        "Docker"
+      ],
+      "performance_rating": 3.62
+    },
+    {
+      "id": 4081,
+      "name": "Daniel Miller",
+      "email": "user70@example.com",
+      "age": 34,
+      "city": "San Antonio",
+      "country": "Italy",
+      "department": "Marketing",
+      "salary": 136659,
+      "is_active": false,
+      "join_date": "2023-03-20",
+      "skills": [
+        "Python",
+        "JavaScript",
+        "SQL",
+        "AWS",
+        "Docker"
+      ],
+      "performance_rating": 3.18
+    },
+    {
+      "id": 4747,
+      "name": "Emma Lopez",
+      "email": "user288@example.com",
+      "age": 50,
+      "city": "San Jose",
+      "country": "Spain",
+      "department": "HR",
+      "salary": 85994,
+      "is_active": true,
+      "join_date": "2023-11-02",
+      "skills": [
+        "SQL",
+        "AWS",
+        "Docker",
+        "Node.js",
+        "Python"
+      ],
+      "performance_rating": 4.22
+    },
+    {
+      "id": 3028,
+      "name": "Mia Rodriguez",
+      "email": "user58@example.com",
+      "age": 55,
+      "city": "San Diego",
+      "country": "Netherlands",
+      "department": "IT",
+      "salary": 91483,
+      "is_active": true,
+      "join_date": "2023-12-23",
+      "skills": [
+        "AWS",
+        "Java",
+        "Python",
+        "SQL",
+        "Docker",
+        "React"
+      ],
+      "performance_rating": 4.37
+    },
+    {
+      "id": 3413,
+      "name": "Amelia Miller",
+      "email": "user975@example.com",
+      "age": 52,
+      "city": "Philadelphia",
+      "country": "India",
+      "department": "Sales",
+      "salary": 100040,
+      "is_active": false,
+      "join_date": "2023-02-24",
+      "skills": [
+        "SQL",
+        "Node.js",
+        "Python",
+        "Docker",
+        "React",
+        "Java"
+      ],
+      "performance_rating": 3.66
+    },
+    {
+      "id": 6459,
+      "name": "Joseph Smith",
+      "email": "user240@example.com",
+      "age": 44,
+      "city": "San Diego",
+      "country": "Japan",
+      "department": "Product",
+      "salary": 139452,
+      "is_active": false,
+      "join_date": "2022-04-05",
+      "skills": [
+        "SQL",
+        "Docker",
+        "Java"
+      ],
+      "performance_rating": 3.44
+    },
+    {
+      "id": 3635,
+      "name": "Jane Martinez",
+      "email": "user587@example.com",
+      "age": 22,
+      "city": "Charlotte",
+      "country": "Italy",
+      "department": "Quality Assurance",
+      "salary": 142840,
+      "is_active": true,
+      "join_date": "2024-05-23",
+      "skills": [
+        "AWS",
+        "Node.js",
+        "Python",
+        "Java",
+        "React"
+      ],
+      "performance_rating": 3.61
+    },
+    {
+      "id": 4417,
+      "name": "Emily Anderson",
+      "email": "user762@example.com",
+      "age": 25,
+      "city": "Detroit",
+      "country": "Germany",
+      "department": "Finance",
+      "salary": 66058,
+      "is_active": true,
+      "join_date": "2023-01-02",
+      "skills": [
+        "AWS",
+        "Docker",
+        "React",
+        "Node.js",
+        "Python"
+      ],
+      "performance_rating": 4.51
+    },
+    {
+      "id": 7337,
+      "name": "Joseph Brown",
+      "email": "user599@example.com",
+      "age": 33,
+      "city": "Phoenix",
+      "country": "Mexico",
+      "department": "Support",
+      "salary": 43104,
+      "is_active": true,
+      "join_date": "2023-07-14",
+      "skills": [
+        "Python",
+        "AWS",
+        "React",
+        "Java",
+        "Node.js"
+      ],
+      "performance_rating": 4.22
+    },
+    {
+      "id": 3377,
+      "name": "Emily Martinez",
+      "email": "user422@example.com",
+      "age": 53,
+      "city": "Charlotte",
+      "country": "Australia",
+      "department": "Research",
+      "salary": 78856,
+      "is_active": false,
+      "join_date": "2023-12-14",
+      "skills": [
+        "Java",
+        "JavaScript",
+        "Python",
+        "AWS"
+      ],
+      "performance_rating": 3.21
+    },
+    {
+      "id": 4657,
+      "name": "William Smith",
+      "email": "user301@example.com",
+      "age": 51,
+      "city": "Fort Worth",
+      "country": "France",
+      "department": "Analytics",
+      "salary": 134180,
+      "is_active": true,
+      "join_date": "2022-07-25",
+      "skills": [
+        "React",
+        "SQL",
+        "Node.js",
+        "AWS"
+      ],
+      "performance_rating": 3.81
+    },
+    {
+      "id": 3130,
+      "name": "Michael Gonzalez",
+      "email": "user350@example.com",
+      "age": 55,
+      "city": "Los Angeles",
+      "country": "Germany",
+      "department": "HR",
+      "salary": 111798,
+      "is_active": true,
+      "join_date": "2024-04-11",
+      "skills": [
+        "Java",
+        "AWS",
+        "Docker",
+        "Python"
+      ],
+      "performance_rating": 4.14
+    },
+    {
+      "id": 4709,
+      "name": "Sophia Davis",
+      "email": "user33@example.com",
+      "age": 64,
+      "city": "San Diego",
+      "country": "Germany",
+      "department": "Design",
+      "salary": 146753,
+      "is_active": true,
+      "join_date": "2020-06-03",
+      "skills": [
+        "JavaScript",
+        "Node.js",
+        "Python",
+        "SQL",
+        "Java"
+      ],
+      "performance_rating": 3.59
+    },
+    {
+      "id": 6778,
+      "name": "Jane Johnson",
+      "email": "user927@example.com",
+      "age": 48,
+      "city": "Chicago",
+      "country": "India",
+      "department": "Engineering",
+      "salary": 89497,
+      "is_active": true,
+      "join_date": "2022-01-21",
+      "skills": [
+        "Docker",
+        "Java",
+        "SQL"
+      ],
+      "performance_rating": 4.07
+    },
+    {
+      "id": 2034,
+      "name": "Emma Jones",
+      "email": "user332@example.com",
+      "age": 52,
+      "city": "Dallas",
+      "country": "Canada",
+      "department": "Finance",
+      "salary": 55466,
+      "is_active": true,
+      "join_date": "2024-01-09",
+      "skills": [
+        "Python",
+        "AWS",
+        "React",
+        "Java"
+      ],
+      "performance_rating": 4.86
+    },
+    {
+      "id": 2920,
+      "name": "James Martinez",
+      "email": "user336@example.com",
+      "age": 60,
+      "city": "San Jose",
+      "country": "Germany",
+      "department": "Design",
+      "salary": 96288,
+      "is_active": false,
+      "join_date": "2022-02-13",
+      "skills": [
+        "AWS",
+        "Java",
+        "Docker",
+        "Python",
+        "JavaScript",
+        "Node.js"
+      ],
+      "performance_rating": 3.21
+    },
+    {
+      "id": 2483,
+      "name": "Emma Brown",
+      "email": "user946@example.com",
+      "age": 55,
+      "city": "Los Angeles",
+      "country": "Netherlands",
+      "department": "IT",
+      "salary": 55200,
+      "is_active": true,
+      "join_date": "2022-11-04",
+      "skills": [
+        "Node.js",
+        "Docker",
+        "Java"
+      ],
+      "performance_rating": 4.47
+    },
+    {
+      "id": 8842,
+      "name": "Daniel Garcia",
+      "email": "user3@example.com",
+      "age": 51,
+      "city": "San Jose",
+      "country": "Italy",
+      "department": "Finance",
+      "salary": 133276,
+      "is_active": true,
+      "join_date": "2024-12-15",
+      "skills": [
+        "Node.js",
+        "SQL",
+        "AWS",
+        "Docker",
+        "Java"
+      ],
+      "performance_rating": 4.51
+    },
+    {
+      "id": 1084,
+      "name": "David Gonzalez",
+      "email": "user785@example.com",
+      "age": 44,
+      "city": "Los Angeles",
+      "country": "Mexico",
+      "department": "Operations",
+      "salary": 127479,
+      "is_active": true,
+      "join_date": "2024-04-01",
+      "skills": [
+        "Docker",
+        "React",
+        "JavaScript",
+        "Java",
+        "AWS",
+        "Node.js"
+      ],
+      "performance_rating": 3.06
+    }
+  ]
+}

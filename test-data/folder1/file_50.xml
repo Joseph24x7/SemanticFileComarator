@@ -1,0 +1,378 @@
+<?xml version="1.0" ?>
+<employees>
+  <employee id="6829">
+    <name>John Gonzalez</name>
+    <email>employee982@company.com</email>
+    <age>34</age>
+    <department>Research</department>
+    <salary currency="USD">86046</salary>
+    <status>inactive</status>
+    <joinDate>2022-04-17</joinDate>
+    <performance max="5.0">4.44</performance>
+    <location>
+      <city>Detroit</city>
+      <country>Spain</country>
+    </location>
+    <skills>
+      <skill>React</skill>
+      <skill>SQL</skill>
+      <skill>JavaScript</skill>
+      <skill>Java</skill>
+    </skills>
+  </employee>
+  <employee id="3373">
+    <name>Daniel Thomas</name>
+    <email>employee614@company.com</email>
+    <age>40</age>
+    <department>Analytics</department>
+    <salary currency="USD">92590</salary>
+    <status>active</status>
+    <joinDate>2020-09-19</joinDate>
+    <performance max="5.0">4.26</performance>
+    <location>
+      <city>Chicago</city>
+      <country>India</country>
+    </location>
+    <skills>
+      <skill>Python</skill>
+      <skill>SQL</skill>
+      <skill>Docker</skill>
+    </skills>
+  </employee>
+  <employee id="7147">
+    <name>Amelia Gonzalez</name>
+    <email>employee239@company.com</email>
+    <age>25</age>
+    <department>Operations</department>
+    <salary currency="USD">63089</salary>
+    <status>active</status>
+    <joinDate>2023-08-03</joinDate>
+    <performance max="5.0">3.18</performance>
+    <location>
+      <city>Houston</city>
+      <country>Spain</country>
+    </location>
+    <skills>
+      <skill>Docker</skill>
+      <skill>AWS</skill>
+      <skill>React</skill>
+    </skills>
+  </employee>
+  <employee id="3221">
+    <name>Emily Jackson</name>
+    <email>employee54@company.com</email>
+    <age>60</age>
+    <department>Engineering</department>
+    <salary currency="USD">95115</salary>
+    <status>inactive</status>
+    <joinDate>2020-10-07</joinDate>
+    <performance max="5.0">3.07</performance>
+    <location>
+      <city>San Jose</city>
+      <country>Italy</country>
+    </location>
+    <skills>
+      <skill>AWS</skill>
+      <skill>SQL</skill>
+      <skill>JavaScript</skill>
+      <skill>Docker</skill>
+    </skills>
+  </employee>
+  <employee id="6160">
+    <name>Emma Anderson</name>
+    <email>employee23@company.com</email>
+    <age>63</age>
+    <department>Quality Assurance</department>
+    <salary currency="USD">131696</salary>
+    <status>active</status>
+    <joinDate>2023-04-06</joinDate>
+    <performance max="5.0">3.04</performance>
+    <location>
+      <city>New York</city>
+      <country>Sweden</country>
+    </location>
+    <skills>
+      <skill>SQL</skill>
+      <skill>Python</skill>
+      <skill>Node.js</skill>
+      <skill>JavaScript</skill>
+    </skills>
+  </employee>
+  <employee id="7579">
+    <name>Amelia Hernandez</name>
+    <email>employee15@company.com</email>
+    <age>46</age>
+    <department>Quality Assurance</department>
+    <salary currency="USD">47005</salary>
+    <status>active</status>
+    <joinDate>2024-11-13</joinDate>
+    <performance max="5.0">4.86</performance>
+    <location>
+      <city>Phoenix</city>
+      <country>Italy</country>
+    </location>
+    <skills>
+      <skill>AWS</skill>
+      <skill>Java</skill>
+      <skill>Docker</skill>
+    </skills>
+  </employee>
+  <employee id="5656">
+    <name>John Jones</name>
+    <email>employee28@company.com</email>
+    <age>31</age>
+    <department>Analytics</department>
+    <salary currency="USD">92096</salary>
+    <status>inactive</status>
+    <joinDate>2023-07-03</joinDate>
+    <performance max="5.0">4.84</performance>
+    <location>
+      <city>Philadelphia</city>
+      <country>Canada</country>
+    </location>
+    <skills>
+      <skill>Docker</skill>
+      <skill>Python</skill>
+      <skill>Java</skill>
+      <skill>SQL</skill>
+    </skills>
+  </employee>
+  <employee id="6563">
+    <name>James Gonzalez</name>
+    <email>employee924@company.com</email>
+    <age>39</age>
+    <department>Support</department>
+    <salary currency="USD">107854</salary>
+    <status>inactive</status>
+    <joinDate>2023-06-04</joinDate>
+    <performance max="5.0">3.65</performance>
+    <location>
+      <city>Los Angeles</city>
+      <country>UK</country>
+    </location>
+    <skills>
+      <skill>Docker</skill>
+      <skill>React</skill>
+      <skill>SQL</skill>
+    </skills>
+  </employee>
+  <employee id="8289">
+    <name>Charlotte Jackson</name>
+    <email>employee839@company.com</email>
+    <age>44</age>
+    <department>Engineering</department>
+    <salary currency="USD">134364</salary>
+    <status>inactive</status>
+    <joinDate>2021-10-24</joinDate>
+    <performance max="5.0">4.13</performance>
+    <location>
+      <city>Columbus</city>
+      <country>Canada</country>
+    </location>
+    <skills>
+      <skill>Java</skill>
+      <skill>AWS</skill>
+      <skill>Docker</skill>
+      <skill>React</skill>
+    </skills>
+  </employee>
+  <employee id="3500">
+    <name>Emily Rodriguez</name>
+    <email>employee513@company.com</email>
+    <age>51</age>
+    <department>HR</department>
+    <salary currency="USD">132401</salary>
+    <status>inactive</status>
+    <joinDate>2020-03-06</joinDate>
+    <performance max="5.0">4.97</performance>
+    <location>
+      <city>Dallas</city>
+      <country>Canada</country>
+    </location>
+    <skills>
+      <skill>Docker</skill>
+      <skill>Java</skill>
+      <skill>JavaScript</skill>
+    </skills>
+  </employee>
+  <employee id="8151">
+    <name>Olivia Martinez</name>
+    <email>employee715@company.com</email>
+    <age>51</age>
+    <department>Support</department>
+    <salary currency="USD">66990</salary>
+    <status>inactive</status>
+    <joinDate>2023-06-23</joinDate>
+    <performance max="5.0">3.22</performance>
+    <location>
+      <city>Detroit</city>
+      <country>India</country>
+    </location>
+    <skills>
+      <skill>JavaScript</skill>
+      <skill>Node.js</skill>
+      <skill>Python</skill>
+      <skill>AWS</skill>
+    </skills>
+  </employee>
+  <employee id="3770">
+    <name>Daniel Jackson</name>
+    <email>employee992@company.com</email>
+    <age>35</age>
+    <department>Research</department>
+    <salary currency="USD">72141</salary>
+    <status>active</status>
+    <joinDate>2021-08-26</joinDate>
+    <performance max="5.0">3.16</performance>
+    <location>
+      <city>Jacksonville</city>
+      <country>South Korea</country>
+    </location>
+    <skills>
+      <skill>AWS</skill>
+      <skill>SQL</skill>
+      <skill>Java</skill>
+      <skill>Python</skill>
+    </skills>
+  </employee>
+  <employee id="7327">
+    <name>Jane Jackson</name>
+    <email>employee171@company.com</email>
+    <age>50</age>
+    <department>Design</department>
+    <salary currency="USD">142870</salary>
+    <status>active</status>
+    <joinDate>2021-08-15</joinDate>
+    <performance max="5.0">4.33</performance>
+    <location>
+      <city>Detroit</city>
+      <country>Japan</country>
+    </location>
+    <skills>
+      <skill>SQL</skill>
+      <skill>AWS</skill>
+      <skill>JavaScript</skill>
+      <skill>React</skill>
+    </skills>
+  </employee>
+  <employee id="3798">
+    <name>James Lopez</name>
+    <email>employee732@company.com</email>
+    <age>29</age>
+    <department>Marketing</department>
+    <salary currency="USD">60895</salary>
+    <status>inactive</status>
+    <joinDate>2021-07-20</joinDate>
+    <performance max="5.0">4.47</performance>
+    <location>
+      <city>Columbus</city>
+      <country>Sweden</country>
+    </location>
+    <skills>
+      <skill>Node.js</skill>
+      <skill>SQL</skill>
+      <skill>Docker</skill>
+      <skill>Python</skill>
+    </skills>
+  </employee>
+  <employee id="4342">
+    <name>Mia Thomas</name>
+    <email>employee758@company.com</email>
+    <age>41</age>
+    <department>Legal</department>
+    <salary currency="USD">47216</salary>
+    <status>active</status>
+    <joinDate>2020-09-16</joinDate>
+    <performance max="5.0">4.16</performance>
+    <location>
+      <city>Detroit</city>
+      <country>USA</country>
+    </location>
+    <skills>
+      <skill>Java</skill>
+      <skill>AWS</skill>
+      <skill>React</skill>
+      <skill>Docker</skill>
+    </skills>
+  </employee>
+  <employee id="8687">
+    <name>Daniel Jackson</name>
+    <email>employee327@company.com</email>
+    <age>37</age>
+    <department>Operations</department>
+    <salary currency="USD">146470</salary>
+    <status>inactive</status>
+    <joinDate>2020-11-27</joinDate>
+    <performance max="5.0">4.27</performance>
+    <location>
+      <city>Charlotte</city>
+      <country>Italy</country>
+    </location>
+    <skills>
+      <skill>Docker</skill>
+      <skill>JavaScript</skill>
+      <skill>Node.js</skill>
+    </skills>
+  </employee>
+  <employee id="9864">
+    <name>Olivia Martinez</name>
+    <email>employee45@company.com</email>
+    <age>54</age>
+    <department>Finance</department>
+    <salary currency="USD">102428</salary>
+    <status>active</status>
+    <joinDate>2020-07-14</joinDate>
+    <performance max="5.0">3.31</performance>
+    <location>
+      <city>Austin</city>
+      <country>France</country>
+    </location>
+    <skills>
+      <skill>JavaScript</skill>
+      <skill>SQL</skill>
+      <skill>Python</skill>
+    </skills>
+  </employee>
+  <employee id="9351">
+    <name>Mia Thomas</name>
+    <email>employee829@company.com</email>
+    <age>53</age>
+    <department>HR</department>
+    <salary currency="USD">55585</salary>
+    <status>inactive</status>
+    <joinDate>2021-07-08</joinDate>
+    <performance max="5.0">3.43</performance>
+    <location>
+      <city>Philadelphia</city>
+      <country>Mexico</country>
+    </location>
+    <skills>
+      <skill>React</skill>
+      <skill>Java</skill>
+      <skill>SQL</skill>
+      <skill>JavaScript</skill>
+      <skill>AWS</skill>
+    </skills>
+  </employee>
+  <employee id="7572">
+    <name>Sophia Williams</name>
+    <email>employee330@company.com</email>
+    <age>46</age>
+    <department>Marketing</department>
+    <salary currency="USD">134277</salary>
+    <status>inactive</status>
+    <joinDate>2024-04-04</joinDate>
+    <performance max="5.0">3.78</performance>
+    <location>
+      <city>San Jose</city>
+      <country>France</country>
+    </location>
+    <skills>
+      <skill>AWS</skill>
+      <skill>React</skill>
+      <skill>Node.js</skill>
+      <skill>Java</skill>
+      <skill>SQL</skill>
+    </skills>
+  </employee>
+</employees>

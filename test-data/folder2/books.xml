@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<library>
+    <book category="fiction" id="1">
+        <year>1925</year>
+        <title>The Great Gatsby</title>
+        <price>10.99</price>
+        <author>F. Scott Fitzgerald</author>
+    </book>
+    <book category="science" id="2">
+        <price>15.99</price>
+        <author>Stephen Hawking</author>
+        <title>A Brief History of Time</title>
+        <year>1988</year>
+    </book>
+</library>

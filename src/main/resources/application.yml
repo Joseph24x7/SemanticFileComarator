@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: file-comparator
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 500MB
+
+server:
+  port: 8080
+  servlet:
+    context-path: /
