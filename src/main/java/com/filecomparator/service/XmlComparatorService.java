@@ -7,229 +7,345 @@ import javax.xml.parsers.DocumentBuilder;
 import javax.xml.parsers.DocumentBuilderFactory;
 import java.nio.file.Path;
 import java.util.*;
-import java.util.stream.Collectors;
 
 @Service
 public class XmlComparatorService implements FileComparator {
 
+    // ⭐ ADD SIMILARITY THRESHOLD
+    private static final int SIMILARITY_THRESHOLD = 5; // Lower = more similar
+
+    /* ============================================================
+       INTERFACE METHODS
+       ============================================================ */
+
+    @Override
     public boolean areEqual(Path file1, Path file2) throws Exception {
-        Document[] docs = parseAndNormalizeXmlDocuments(file1, file2);
-        return compareNodes(docs[0].getDocumentElement(), docs[1].getDocumentElement());
+
+        Document d1 = parseXml(file1);
+        Document d2 = parseXml(file2);
+
+        normalize(d1.getDocumentElement());
+        normalize(d2.getDocumentElement());
+
+        return compareNodes(d1.getDocumentElement(), d2.getDocumentElement());
     }
 
+    @Override
     public List<String> findDifferences(Path file1, Path file2) throws Exception {
-        Document[] docs = parseAndNormalizeXmlDocuments(file1, file2);
+
+        Document d1 = parseXml(file1);
+        Document d2 = parseXml(file2);
+
+        normalize(d1.getDocumentElement());
+        normalize(d2.getDocumentElement());
 
         List<String> diffs = new ArrayList<>();
-        compareNodesDetailed("root", docs[0].getDocumentElement(), docs[1].getDocumentElement(), diffs);
+
+        compareNodesDetailed(
+                d1.getDocumentElement(),
+                d2.getDocumentElement(),
+                "root",
+                diffs
+        );
+
         return diffs;
     }
 
-    // ================= PARSING =================
-
-    private Document[] parseAndNormalizeXmlDocuments(Path f1, Path f2) throws Exception {
-        Document d1 = parseXml(f1);
-        Document d2 = parseXml(f2);
-
-        normalizeElementOrder(d1.getDocumentElement());
-        normalizeElementOrder(d2.getDocumentElement());
-
-        return new Document[]{d1, d2};
-    }
+    /* ============================================================
+       XML PARSER
+       ============================================================ */
 
     private Document parseXml(Path file) throws Exception {
 
         DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
-        factory.setNamespaceAware(true);
         factory.setIgnoringComments(true);
-
-        // 🔐 Prevent XXE attacks
-        factory.setFeature("http://apache.org/xml/features/disallow-doctype-decl", true);
-        factory.setFeature("http://xml.org/sax/features/external-general-entities", false);
-        factory.setFeature("http://xml.org/sax/features/external-parameter-entities", false);
+        factory.setNamespaceAware(true);
 
         DocumentBuilder builder = factory.newDocumentBuilder();
-        Document doc = builder.parse(file.toFile());
-        doc.normalizeDocument();
-
-        return doc;
+        return builder.parse(file.toFile());
     }
 
-    // ================= NORMALIZATION =================
-
-    private void normalizeElementOrder(Element element) {
-
-        List<Element> children = getChildElements(element);
-
-        Map<String, List<Element>> grouped =
-                children.stream().collect(Collectors.groupingBy(Node::getNodeName, LinkedHashMap::new, Collectors.toList()));
-
-        grouped.values().forEach(this::sortNodeGroup);
-
-        // Rebuild order
-        children.forEach(element::removeChild);
-        grouped.values().forEach(list -> list.forEach(element::appendChild));
-
-        children.forEach(this::normalizeElementOrder);
+    private void normalize(Node node) {
+        node.normalize();
     }
 
-    private void sortNodeGroup(List<Element> nodes) {
-
-        if (nodes.size() <= 1) return;
-
-        nodes.sort(Comparator
-                .comparing((Element e) -> e.getAttribute("id"), Comparator.nullsLast(String::compareTo))
-                .thenComparing(this::getTextContent));
-    }
-
-    // ================= COMPARISON =================
+    /* ============================================================
+       BASIC EQUALITY CHECK
+       ============================================================ */
 
     private boolean compareNodes(Node n1, Node n2) {
 
-        if (!basicNodeValidation(n1, n2)) return false;
+        if (!n1.getNodeName().equals(n2.getNodeName()))
+            return false;
 
-        if (!compareAttributes(n1, n2)) return false;
+        if (!compareAttributes(n1, n2))
+            return false;
 
-        if (!Objects.equals(getTextContent(n1), getTextContent(n2))) return false;
+        if (!Objects.equals(text(n1), text(n2)))
+            return false;
 
-        List<Element> c1 = getChildElements(n1);
-        List<Element> c2 = getChildElements(n2);
+        List<Element> c1 = children(n1);
+        List<Element> c2 = children(n2);
 
-        if (c1.size() != c2.size()) return false;
+        if (c1.size() != c2.size())
+            return false;
 
-        for (int i = 0; i < c1.size(); i++) {
-            if (!compareNodes(c1.get(i), c2.get(i))) return false;
+        boolean[] matched = new boolean[c2.size()];
+
+        for (Element e1 : c1) {
+
+            boolean found = false;
+
+            for (int i = 0; i < c2.size(); i++) {
+
+                if (!matched[i] && compareNodes(e1, c2.get(i))) {
+                    matched[i] = true;
+                    found = true;
+                    break;
+                }
+            }
+
+            if (!found) return false;
         }
 
         return true;
     }
 
-    private void compareNodesDetailed(String path, Node n1, Node n2, List<String> diffs) {
+    /* ============================================================
+       DETAILED COMPARISON
+       ============================================================ */
 
-        if (!basicNodeValidationDetailed(path, n1, n2, diffs)) return;
+    private void compareNodesDetailed(
+            Node n1,
+            Node n2,
+            String path,
+            List<String> diffs
+    ) {
+
+        if (!n1.getNodeName().equals(n2.getNodeName())) {
+            diffs.add(path + ": Node name differs "
+                    + n1.getNodeName() + " vs " + n2.getNodeName());
+            return;
+        }
 
         compareAttributesDetailed(path, n1, n2, diffs);
 
-        String t1 = getTextContent(n1);
-        String t2 = getTextContent(n2);
+        String t1 = text(n1);
+        String t2 = text(n2);
 
         if (!Objects.equals(t1, t2) && (!t1.isEmpty() || !t2.isEmpty())) {
             diffs.add(path + ": Text differs [" + t1 + "] vs [" + t2 + "]");
         }
 
-        List<Element> c1 = getChildElements(n1);
-        List<Element> c2 = getChildElements(n2);
+        greedyMatch(children(n1), children(n2), path, diffs);
+    }
 
-        if (c1.size() != c2.size()) {
-            diffs.add(path + ": Child count differs " + c1.size() + " vs " + c2.size());
+    /* ============================================================
+       GREEDY MATCHING FIX
+       ============================================================ */
+
+    private void greedyMatch(
+            List<Element> list1,
+            List<Element> list2,
+            String path,
+            List<String> diffs
+    ) {
+
+        // ⭐ REPORT SIZE DIFFERENCE FIRST
+        if (list1.size() != list2.size()) {
+            diffs.add(path + ": Child element count differs ("
+                    + list1.size() + " vs " + list2.size() + ")");
         }
 
-        for (int i = 0; i < Math.min(c1.size(), c2.size()); i++) {
-            compareNodesDetailed(path + "/" + c1.get(i).getNodeName() + "[" + (i + 1) + "]",
-                    c1.get(i), c2.get(i), diffs);
+        boolean[] matched2 = new boolean[list2.size()];
+
+        for (int i = 0; i < list1.size(); i++) {
+
+            Element e1 = list1.get(i);
+
+            int bestIndex = -1;
+            int bestScore = Integer.MAX_VALUE;
+
+            for (int j = 0; j < list2.size(); j++) {
+
+                if (matched2[j]) continue;
+
+                int score = similarityScore(e1, list2.get(j));
+
+                if (score < bestScore) {
+                    bestScore = score;
+                    bestIndex = j;
+                }
+            }
+
+            // ⭐ FIX: Check similarity threshold
+            if (bestIndex == -1 || bestScore > SIMILARITY_THRESHOLD) {
+                diffs.add(path + "[" + i + "] only in first file -> "
+                        + e1.getNodeName());
+            } else {
+
+                matched2[bestIndex] = true;
+
+                // ⭐ Only compare if similar enough
+                compareNodesDetailed(
+                        e1,
+                        list2.get(bestIndex),
+                        path + "[" + i + "→" + bestIndex + "]",
+                        diffs
+                );
+            }
+        }
+
+        // ⭐ Report unmatched from list2
+        for (int j = 0; j < list2.size(); j++) {
+            if (!matched2[j]) {
+                diffs.add(path + "[" + j + "] only in second file -> "
+                        + list2.get(j).getNodeName());
+            }
         }
     }
 
-    // ================= VALIDATION =================
+    /* ============================================================
+       SIMILARITY LOGIC
+       ============================================================ */
 
-    private boolean basicNodeValidation(Node n1, Node n2) {
-        return n1 != null &&
-                n2 != null &&
-                n1.getNodeType() == n2.getNodeType() &&
-                Objects.equals(n1.getNodeName(), n2.getNodeName());
+    private int similarityScore(Element e1, Element e2) {
+
+        int score = 0;
+
+        if (!e1.getNodeName().equals(e2.getNodeName()))
+            return 1000;
+
+        score += attributeDifference(e1, e2) * 10; // ⭐ Increased from 2 to 10
+
+        if (!Objects.equals(text(e1), text(e2)))
+            score += 5;
+
+        score += Math.abs(children(e1).size() - children(e2).size());
+
+        return score;
     }
 
-    private boolean basicNodeValidationDetailed(String path, Node n1, Node n2, List<String> diffs) {
+    private int attributeDifference(Node n1, Node n2) {
 
-        if (n1 == null) {
-            diffs.add(path + ": Missing in first file");
-            return false;
+        NamedNodeMap a1 = n1.getAttributes();
+        NamedNodeMap a2 = n2.getAttributes();
+
+        int diff = Math.abs(
+                (a1 == null ? 0 : a1.getLength())
+                        - (a2 == null ? 0 : a2.getLength())
+        );
+
+        if (a1 != null && a2 != null) {
+
+            for (int i = 0; i < a1.getLength(); i++) {
+
+                Node attr = a1.item(i);
+                Node other = a2.getNamedItem(attr.getNodeName());
+
+                if (other == null ||
+                        !Objects.equals(attr.getNodeValue(), other.getNodeValue())) {
+                    diff++;
+                }
+            }
         }
 
-        if (n2 == null) {
-            diffs.add(path + ": Missing in second file");
-            return false;
-        }
+        return diff;
+    }
 
-        if (n1.getNodeType() != n2.getNodeType()) {
-            diffs.add(path + ": Node type differs");
-            return false;
-        }
+    /* ============================================================
+       ATTRIBUTE COMPARISON
+       ============================================================ */
 
-        if (!Objects.equals(n1.getNodeName(), n2.getNodeName())) {
-            diffs.add(path + ": Node name differs");
-            return false;
+    private boolean compareAttributes(Node n1, Node n2) {
+
+        NamedNodeMap a1 = n1.getAttributes();
+        NamedNodeMap a2 = n2.getAttributes();
+
+        if (a1 == null && a2 == null) return true;
+        if (a1 == null || a2 == null) return false;
+        if (a1.getLength() != a2.getLength()) return false;
+
+        for (int i = 0; i < a1.getLength(); i++) {
+
+            Node attr = a1.item(i);
+            Node other = a2.getNamedItem(attr.getNodeName());
+
+            if (other == null) return false;
+
+            if (!Objects.equals(attr.getNodeValue(), other.getNodeValue()))
+                return false;
         }
 
         return true;
     }
 
-    // ================= ATTRIBUTES =================
+    private void compareAttributesDetailed(
+            String path,
+            Node n1,
+            Node n2,
+            List<String> diffs
+    ) {
 
-    private boolean compareAttributes(Node n1, Node n2) {
+        NamedNodeMap a1 = n1.getAttributes();
+        NamedNodeMap a2 = n2.getAttributes();
 
-        Map<String, String> a1 = getAttributes(n1);
-        Map<String, String> a2 = getAttributes(n2);
+        Set<String> names = new HashSet<>();
 
-        return a1.equals(a2);
-    }
+        if (a1 != null)
+            for (int i = 0; i < a1.getLength(); i++)
+                names.add(a1.item(i).getNodeName());
 
-    private void compareAttributesDetailed(String path, Node n1, Node n2, List<String> diffs) {
+        if (a2 != null)
+            for (int i = 0; i < a2.getLength(); i++)
+                names.add(a2.item(i).getNodeName());
 
-        Map<String, String> a1 = getAttributes(n1);
-        Map<String, String> a2 = getAttributes(n2);
+        for (String name : names) {
 
-        Set<String> allKeys = new HashSet<>(a1.keySet());
-        allKeys.addAll(a2.keySet());
+            String v1 = a1 != null && a1.getNamedItem(name) != null
+                    ? a1.getNamedItem(name).getNodeValue()
+                    : null;
 
-        for (String key : allKeys) {
-            if (!Objects.equals(a1.get(key), a2.get(key))) {
-                diffs.add(path + "@" + key + ": " + a1.get(key) + " vs " + a2.get(key));
+            String v2 = a2 != null && a2.getNamedItem(name) != null
+                    ? a2.getNamedItem(name).getNodeValue()
+                    : null;
+
+            if (!Objects.equals(v1, v2)) {
+                diffs.add(path + "@" + name + ": [" + v1 + "] vs [" + v2 + "]");
             }
         }
     }
 
-    private Map<String, String> getAttributes(Node node) {
+    /* ============================================================
+       HELPERS
+       ============================================================ */
 
-        NamedNodeMap map = node.getAttributes();
-        if (map == null) return Collections.emptyMap();
+    private List<Element> children(Node node) {
 
-        Map<String, String> result = new HashMap<>();
-        for (int i = 0; i < map.getLength(); i++) {
-            Node attr = map.item(i);
-            result.put(attr.getNodeName(), attr.getNodeValue());
-        }
-        return result;
-    }
+        List<Element> list = new ArrayList<>();
 
-    // ================= HELPERS =================
+        NodeList nl = node.getChildNodes();
 
-    private List<Element> getChildElements(Node node) {
-
-        NodeList children = node.getChildNodes();
-        List<Element> elements = new ArrayList<>();
-
-        for (int i = 0; i < children.getLength(); i++) {
-            if (children.item(i).getNodeType() == Node.ELEMENT_NODE) {
-                elements.add((Element) children.item(i));
+        for (int i = 0; i < nl.getLength(); i++) {
+            if (nl.item(i).getNodeType() == Node.ELEMENT_NODE) {
+                list.add((Element) nl.item(i));
             }
         }
 
-        return elements;
+        return list;
     }
 
-    private String getTextContent(Node node) {
+    private String text(Node node) {
 
-        NodeList children = node.getChildNodes();
-        StringBuilder sb = new StringBuilder();
+        NodeList nl = node.getChildNodes();
 
-        for (int i = 0; i < children.getLength(); i++) {
-            if (children.item(i).getNodeType() == Node.TEXT_NODE) {
-                String val = children.item(i).getNodeValue();
-                if (val != null) sb.append(val.trim());
+        for (int i = 0; i < nl.getLength(); i++) {
+
+            if (nl.item(i).getNodeType() == Node.TEXT_NODE) {
+                return nl.item(i).getTextContent().trim();
             }
         }
 
-        return sb.toString();
+        return "";
     }
 }

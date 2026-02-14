@@ -1,26 +1,5 @@
 <?xml version="1.0" ?>
 <employees>
-  <employee id="6716">
-    <name>Sophia Gonzalez</name>
-    <email>employee157@company.com</email>
-    <age>36</age>
-    <department>Engineering</department>
-    <salary currency="USD">113926</salary>
-    <status>inactive</status>
-    <joinDate>2022-06-19</joinDate>
-    <performance max="5.0">3.77</performance>
-    <location>
-      <city>San Jose</city>
-      <country>Sweden</country>
-    </location>
-    <skills>
-      <skill>Node.js</skill>
-      <skill>JavaScript</skill>
-      <skill>Java</skill>
-      <skill>Docker</skill>
-      <skill>React</skill>
-    </skills>
-  </employee>
   <employee id="2629">
     <name>Sophia Brown</name>
     <email>employee746@company.com</email>
@@ -40,25 +19,41 @@
       <skill>SQL</skill>
     </skills>
   </employee>
-  <employee id="3986">
-    <name>Amelia Anderson</name>
-    <email>employee756@company.com</email>
-    <age>64</age>
-    <department>Product</department>
-    <salary currency="USD">108059</salary>
+  <employee id="6716">
+    <name>Sophia Gonzalez</name>
+    <email>employee157@company.com</email>
+    <age>36</age>
+    <department>Engineering</department>
+    <salary currency="USD">113926</salary>
     <status>inactive</status>
-    <joinDate>2023-03-01</joinDate>
-    <performance max="5.0">3.55</performance>
+    <joinDate>2022-06-19</joinDate>
+    <performance max="5.0">3.77</performance>
     <location>
-      <city>Jacksonville</city>
-      <country>Mexico</country>
+      <city>San Jssose</city>
+      <country>Sweden</country>
     </location>
     <skills>
       <skill>Node.js</skill>
-      <skill>JavaScript</skill>
-      <skill>React</skill>
-      <skill>AWS</skill>
-      <skill>Python</skill>
+      <skill>JavaScrssipt</skill>
+      <skill>Docker</skill>
+    </skills>
+  </employee>
+  <employee id="8299">
+    <name>William Miller</name>
+    <email>employee824@company.com</email>
+    <age>48</age>
+    <salary currency="USD">116178</salary>
+    <status>inactive</status>
+    <joinDate>2024-07-27</joinDate>
+    <performance max="5.0">3.61</performance>
+    <location>
+      <city>Phoenix</city>
+      <country>Germany</country>
+    </location>
+    <skills>
+      <skill>Java</skill>
+      <skill>Node.js</skill>
+      <skill>SQL</skill>
     </skills>
   </employee>
   <employee id="7743">
@@ -79,25 +74,6 @@
       <skill>Node.js</skill>
       <skill>Docker</skill>
       <skill>Java</skill>
-    </skills>
-  </employee>
-  <employee id="8299">
-    <name>William Miller</name>
-    <email>employee824@company.com</email>
-    <age>48</age>
-    <department>HR</department>
-    <salary currency="USD">116178</salary>
-    <status>inactive</status>
-    <joinDate>2024-07-27</joinDate>
-    <performance max="5.0">3.61</performance>
-    <location>
-      <city>Phoenix</city>
-      <country>Germany</country>
-    </location>
-    <skills>
-      <skill>Java</skill>
-      <skill>Node.js</skill>
-      <skill>SQL</skill>
     </skills>
   </employee>
   <employee id="4886">
@@ -597,34 +573,12 @@
       <skill>Node.js</skill>
     </skills>
   </employee>
-  <employee id="1478">
-    <name>Alexander Brown</name>
-    <email>employee154@company.com</email>
-    <age>36</age>
-    <department>Finance</department>
-    <salary currency="USD">62216</salary>
-    <status>active</status>
-    <joinDate>2022-08-12</joinDate>
-    <performance max="5.0">4.51</performance>
-    <location>
-      <city>Houston</city>
-      <country>Brazil</country>
-    </location>
-    <skills>
-      <skill>Docker</skill>
-      <skill>Java</skill>
-      <skill>AWS</skill>
-      <skill>Node.js</skill>
-      <skill>SQL</skill>
-    </skills>
-  </employee>
   <employee id="1650">
     <name>Isabella Miller</name>
     <email>employee23@company.com</email>
     <age>22</age>
-    <department>Research</department>
+    <department>Reseasrch</department>
     <salary currency="USD">91875</salary>
-    <status>inactive</status>
     <joinDate>2020-12-11</joinDate>
     <performance max="5.0">3.5</performance>
     <location>
@@ -637,6 +591,25 @@
       <skill>AWS</skill>
       <skill>Python</skill>
       <skill>React</skill>
+    </skills>
+  </employee>
+  <employee id="8373">
+    <name>Sarah Miller</name>
+    <email>employee403@company.com</email>
+    <age>25</age>
+    <department>Customer Success</department>
+    <salary currency="USD">124940</salary>
+    <status>active</status>
+    <joinDate>2024-01-16</joinDate>
+    <performance max="5.0">4.24</performance>
+    <location>
+      <city>San Jose</city>
+      <country>USA</country>
+    </location>
+    <skills>
+      <skill>Python</skill>
+      <skill>JavaScript</skill>
+      <skill>Docker</skill>
     </skills>
   </employee>
   <employee id="9595">
@@ -679,27 +652,6 @@
       <skill>Python</skill>
       <skill>Docker</skill>
       <skill>SQL</skill>
-    </skills>
-  </employee>
-  <employee id="8373">
-    <name>Sarah Miller</name>
-    <email>employee403@company.com</email>
-    <age>25</age>
-    <department>Customer Success</department>
-    <salary currency="USD">124940</salary>
-    <status>active</status>
-    <joinDate>2024-01-16</joinDate>
-    <performance max="5.0">4.24</performance>
-    <location>
-      <city>San Jose</city>
-      <country>USA</country>
-    </location>
-    <skills>
-      <skill>Python</skill>
-      <skill>JavaScript</skill>
-      <skill>Docker</skill>
-      <skill>Node.js</skill>
-      <skill>Java</skill>
     </skills>
   </employee>
 </employees>

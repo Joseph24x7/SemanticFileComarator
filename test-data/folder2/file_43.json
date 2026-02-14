@@ -1,411 +1,399 @@
 {
   "products": [
     {
-      "product_id": "PROD19113",
-      "name": "Webcam",
-      "category": "Electronics",
-      "price": 626.31,
-      "stock": 57,
-      "supplier": "Supplier E",
-      "rating": 4.1,
-      "reviews_count": 812,
-      "tags": [
-        "new",
-        "premium",
-        "trending"
-      ],
-      "warranty_months": 24
-    },
-    {
-      "product_id": "PROD95627",
-      "name": "Headphones",
-      "category": "Furniture",
-      "price": 435.58,
-      "stock": 337,
-      "supplier": "Supplier E",
-      "rating": 3.4,
-      "reviews_count": 412,
-      "tags": [
-        "eco-friendly",
-        "sale",
-        "premium",
-        "new"
-      ],
-      "warranty_months": 12
-    },
-    {
-      "product_id": "PROD66971",
-      "name": "Tablet",
-      "category": "Accessories",
-      "price": 467.12,
-      "stock": 182,
-      "supplier": "Supplier F",
-      "rating": 4.6,
-      "reviews_count": 529,
-      "tags": [
-        "sale",
-        "new",
-        "premium",
-        "popular"
-      ],
-      "warranty_months": 24
-    },
-    {
-      "product_id": "PROD22619",
-      "name": "Chair",
-      "category": "Furniture",
-      "price": 609.09,
-      "stock": 399,
-      "supplier": "Supplier B",
-      "rating": 4.1,
-      "reviews_count": 562,
-      "tags": [
-        "sale",
-        "popular"
-      ],
-      "warranty_months": 24
-    },
-    {
-      "product_id": "PROD48398",
-      "name": "Charger",
-      "category": "Furniture",
-      "price": 224.91,
-      "stock": 297,
-      "supplier": "Supplier A",
-      "rating": 4.4,
-      "reviews_count": 143,
-      "tags": [
-        "trending",
-        "premium",
-        "popular"
-      ],
-      "warranty_months": 12
-    },
-    {
-      "product_id": "PROD86858",
+      "product_id": "PROD11750",
       "name": "Keyboard",
-      "category": "Electronics",
-      "price": 165.38,
+      "category": "Accessories",
+      "price": 673.21,
+      "stock": 337,
+      "supplier": "Supplier G",
+      "rating": 3.4,
+      "reviews_count": 991,
+      "tags": [
+        "eco-friendly",
+        "popular"
+      ],
+      "warranty_months": 12
+    },
+    {
+      "product_id": "PROD71009",
+      "name": "Tablet",
+      "category": "Furniture",
+      "price": 154.78,
       "stock": 399,
-      "supplier": "Supplier F",
-      "rating": 3.1,
-      "reviews_count": 658,
-      "tags": [
-        "sale",
-        "popular",
-        "eco-friendly"
-      ],
-      "warranty_months": 36
-    },
-    {
-      "product_id": "PROD85896",
-      "name": "Adapter",
-      "category": "Accessories",
-      "price": 665.59,
-      "stock": 223,
-      "supplier": "Supplier C",
-      "rating": 4.8,
-      "reviews_count": 283,
-      "tags": [
-        "eco-friendly",
-        "popular",
-        "new",
-        "trending"
-      ],
-      "warranty_months": 36
-    },
-    {
-      "product_id": "PROD67134",
-      "name": "Chair",
-      "category": "Office Supplies",
-      "price": 896.53,
-      "stock": 109,
-      "supplier": "Supplier B",
-      "rating": 3.9,
-      "reviews_count": 534,
-      "tags": [
-        "new",
-        "premium",
-        "eco-friendly"
-      ],
-      "warranty_months": 24
-    },
-    {
-      "product_id": "PROD42427",
-      "name": "Laptop",
-      "category": "Accessories",
-      "price": 280.29,
-      "stock": 14,
-      "supplier": "Supplier D",
-      "rating": 3.7,
-      "reviews_count": 383,
+      "supplier": "Supplier G",
+      "rating": 4.7,
+      "reviews_count": 990,
       "tags": [
         "trending",
-        "eco-friendly",
-        "premium",
-        "new"
-      ],
-      "warranty_months": 6
-    },
-    {
-      "product_id": "PROD64505",
-      "name": "Monitor",
-      "category": "Office Supplies",
-      "price": 900.08,
-      "stock": 328,
-      "supplier": "Supplier B",
-      "rating": 3.4,
-      "reviews_count": 873,
-      "tags": [
-        "new",
-        "trending",
-        "popular",
-        "sale"
-      ],
-      "warranty_months": 12
-    },
-    {
-      "product_id": "PROD78652",
-      "name": "Mouse",
-      "category": "Accessories",
-      "price": 194.98,
-      "stock": 423,
-      "supplier": "Supplier D",
-      "rating": 3.3,
-      "reviews_count": 403,
-      "tags": [
-        "premium",
-        "popular"
-      ],
-      "warranty_months": 12
-    },
-    {
-      "product_id": "PROD87422",
-      "name": "Laptop",
-      "category": "Office Supplies",
-      "price": 659.43,
-      "stock": 47,
-      "supplier": "Supplier E",
-      "rating": 3.7,
-      "reviews_count": 328,
-      "tags": [
-        "premium",
-        "eco-friendly",
-        "sale"
-      ],
-      "warranty_months": 36
-    },
-    {
-      "product_id": "PROD82083",
-      "name": "Cable",
-      "category": "Electronics",
-      "price": 330.27,
-      "stock": 109,
-      "supplier": "Supplier D",
-      "rating": 3.7,
-      "reviews_count": 531,
-      "tags": [
-        "new",
-        "popular",
-        "eco-friendly",
-        "sale"
-      ],
-      "warranty_months": 36
-    },
-    {
-      "product_id": "PROD80837",
-      "name": "Laptop",
-      "category": "Furniture",
-      "price": 502.66,
-      "stock": 87,
-      "supplier": "Supplier D",
-      "rating": 3.4,
-      "reviews_count": 876,
-      "tags": [
-        "new",
-        "eco-friendly"
-      ],
-      "warranty_months": 6
-    },
-    {
-      "product_id": "PROD20613",
-      "name": "Cable",
-      "category": "Furniture",
-      "price": 40.84,
-      "stock": 342,
-      "supplier": "Supplier D",
-      "rating": 3.8,
-      "reviews_count": 496,
-      "tags": [
-        "premium",
-        "trending",
-        "eco-friendly",
-        "sale"
-      ],
-      "warranty_months": 24
-    },
-    {
-      "product_id": "PROD90480",
-      "name": "Phone",
-      "category": "Office Supplies",
-      "price": 958.96,
-      "stock": 236,
-      "supplier": "Supplier F",
-      "rating": 4.1,
-      "reviews_count": 792,
-      "tags": [
-        "trending",
-        "sale",
         "premium"
       ],
-      "warranty_months": 36
+      "warranty_months": 12
     },
     {
-      "product_id": "PROD61059",
-      "name": "Headphones",
-      "category": "Furniture",
-      "price": 830.54,
-      "stock": 412,
+      "product_id": "PROD12581",
+      "name": "Tablet",
+      "category": "Office Supplies",
+      "price": 549.16,
+      "stock": 150,
+      "supplier": "Supplier D",
+      "rating": 4.6,
+      "reviews_count": 27,
+      "tags": [
+        "trending",
+        "premium"
+      ],
+      "warranty_months": 12
+    },
+    {
+      "product_id": "PROD19109",
+      "name": "Laptop",
+      "category": "Office Supplies",
+      "price": 653.86,
+      "stock": 257,
       "supplier": "Supplier A",
-      "rating": 4.3,
-      "reviews_count": 804,
+      "rating": 3.4,
+      "reviews_count": 432,
       "tags": [
-        "popular",
-        "trending",
+        "sale",
+        "new",
         "premium"
-      ],
-      "warranty_months": 12
-    },
-    {
-      "product_id": "PROD68307",
-      "name": "Speaker",
-      "category": "Furniture",
-      "price": 904.36,
-      "stock": 485,
-      "supplier": "Supplier F",
-      "rating": 3.7,
-      "reviews_count": 673,
-      "tags": [
-        "eco-friendly",
-        "popular",
-        "new"
       ],
       "warranty_months": 6
     },
     {
-      "product_id": "PROD49828",
-      "name": "Router",
-      "category": "Electronics",
-      "price": 707.89,
-      "stock": 112,
+      "product_id": "PROD77778",
+      "name": "Keyboard",
+      "category": "Furniture",
+      "price": 368.54,
+      "stock": 73,
+      "supplier": "Supplier E",
+      "rating": 3.5,
+      "reviews_count": 948,
+      "tags": [
+        "popular",
+        "new"
+      ],
+      "warranty_months": 24
+    },
+    {
+      "product_id": "PROD60531",
+      "name": "Cable",
+      "category": "Furniture",
+      "price": 468.34,
+      "stock": 294,
       "supplier": "Supplier C",
-      "rating": 3.0,
-      "reviews_count": 596,
+      "rating": 5.0,
+      "reviews_count": 467,
+      "tags": [
+        "premium",
+        "eco-friendly",
+        "new"
+      ],
+      "warranty_months": 24
+    },
+    {
+      "product_id": "PROD83933",
+      "name": "Scanner",
+      "category": "Office Supplies",
+      "price": 733.29,
+      "stock": 311,
+      "supplier": "Supplier D",
+      "rating": 4.8,
+      "reviews_count": 262,
       "tags": [
         "trending",
-        "eco-friendly",
-        "new",
-        "popular"
+        "premium",
+        "eco-friendly"
       ],
       "warranty_months": 12
     },
     {
-      "product_id": "PROD44666",
-      "name": "Switch",
-      "category": "Office Supplies",
-      "price": 516.93,
-      "stock": 455,
-      "supplier": "Supplier E",
-      "rating": 4.2,
-      "reviews_count": 331,
+      "product_id": "PROD43153",
+      "name": "Mouse",
+      "category": "Electronics",
+      "price": 433.46,
+      "stock": 72,
+      "supplier": "Supplier D",
+      "rating": 4.5,
+      "reviews_count": 36,
       "tags": [
         "premium",
-        "popular"
+        "sale",
+        "popular",
+        "eco-friendly"
       ],
       "warranty_months": 36
     },
     {
-      "product_id": "PROD70163",
-      "name": "Phone",
-      "category": "Furniture",
-      "price": 157.0,
-      "stock": 238,
-      "supplier": "Supplier C",
-      "rating": 3.6,
-      "reviews_count": 74,
+      "product_id": "PROD40108",
+      "name": "Desk",
+      "category": "Office Supplies",
+      "price": 282.7,
+      "stock": 30,
+      "supplier": "Supplier E",
+      "rating": 3.8,
+      "reviews_count": 297,
       "tags": [
-        "premium",
-        "popular",
-        "eco-friendly",
-        "new"
+        "trending",
+        "sale"
       ],
-      "warranty_months": 12
+      "warranty_months": 36
     },
     {
-      "product_id": "PROD75431",
+      "product_id": "PROD92441",
       "name": "Battery",
       "category": "Accessories",
-      "price": 62.12,
-      "stock": 314,
-      "supplier": "Supplier D",
-      "rating": 3.9,
-      "reviews_count": 436,
+      "price": 333.64,
+      "stock": 142,
+      "supplier": "Supplier C",
+      "rating": 4.7,
+      "reviews_count": 630,
       "tags": [
-        "popular",
-        "sale",
-        "new"
+        "trending",
+        "eco-friendly",
+        "new",
+        "popular"
+      ],
+      "warranty_months": 36
+    },
+    {
+      "product_id": "PROD91950",
+      "name": "Router",
+      "category": "Office Supplies",
+      "price": 15.88,
+      "stock": 125,
+      "supplier": "Supplier B",
+      "rating": 3.8,
+      "reviews_count": 538,
+      "tags": [
+        "new",
+        "trending",
+        "premium"
       ],
       "warranty_months": 6
     },
     {
-      "product_id": "PROD76507",
+      "product_id": "PROD66164",
       "name": "Switch",
       "category": "Electronics",
-      "price": 664.21,
-      "stock": 335,
-      "supplier": "Supplier A",
-      "rating": 4.2,
-      "reviews_count": 334,
+      "price": 964.94,
+      "stock": 405,
+      "supplier": "Supplier B",
+      "rating": 4.1,
+      "reviews_count": 236,
       "tags": [
         "premium",
-        "sale",
-        "popular",
-        "trending"
+        "eco-friendly"
       ],
       "warranty_months": 24
     },
     {
-      "product_id": "PROD69042",
-      "name": "Printer",
-      "category": "Electronics",
-      "price": 105.71,
-      "stock": 225,
-      "supplier": "Supplier F",
-      "rating": 4.9,
-      "reviews_count": 114,
+      "product_id": "PROD20421",
+      "name": "Phone",
+      "category": "Accessories",
+      "price": 488.94,
+      "stock": 491,
+      "supplier": "Supplier D",
+      "rating": 4.8,
+      "reviews_count": 975,
       "tags": [
-        "trending",
         "sale",
-        "new",
         "eco-friendly"
       ],
       "warranty_months": 36
     },
     {
-      "product_id": "PROD52472",
-      "name": "Chair",
+      "product_id": "PROD93374",
+      "name": "Keyboard",
+      "category": "Furniture",
+      "price": 329.12,
+      "stock": 156,
+      "supplier": "Supplier G",
+      "rating": 3.4,
+      "reviews_count": 181,
+      "tags": [
+        "new",
+        "premium",
+        "trending",
+        "sale"
+      ],
+      "warranty_months": 6
+    },
+    {
+      "product_id": "PROD91594",
+      "name": "Microphone",
+      "category": "Office Supplies",
+      "price": 954.84,
+      "stock": 104,
+      "supplier": "Supplier G",
+      "rating": 4.9,
+      "reviews_count": 690,
+      "tags": [
+        "new",
+        "eco-friendly"
+      ],
+      "warranty_months": 12
+    },
+    {
+      "product_id": "PROD55498",
+      "name": "Webcam",
+      "category": "Office Supplies",
+      "price": 514.17,
+      "stock": 199,
+      "supplier": "Supplier G",
+      "rating": 4.1,
+      "reviews_count": 446,
+      "tags": [
+        "premium",
+        "new",
+        "eco-friendly"
+      ],
+      "warranty_months": 6
+    },
+    {
+      "product_id": "PROD42858",
+      "name": "Charger",
       "category": "Accessories",
-      "price": 140.44,
-      "stock": 18,
-      "supplier": "Supplier F",
-      "rating": 4.3,
-      "reviews_count": 874,
+      "price": 39.69,
+      "stock": 370,
+      "supplier": "Supplier E",
+      "rating": 4.7,
+      "reviews_count": 23,
+      "tags": [
+        "trending",
+        "sale",
+        "eco-friendly"
+      ],
+      "warranty_months": 6
+    },
+    {
+      "product_id": "PROD19955",
+      "name": "Mouse",
+      "category": "Furniture",
+      "price": 516.98,
+      "stock": 124,
+      "supplier": "Supplier A",
+      "rating": 4.6,
+      "reviews_count": 58,
       "tags": [
         "popular",
         "premium",
-        "eco-friendly"
+        "new"
+      ],
+      "warranty_months": 12
+    },
+    {
+      "product_id": "PROD13633",
+      "name": "Phone",
+      "category": "Office Supplies",
+      "price": 729.03,
+      "stock": 34,
+      "supplier": "Supplier F",
+      "rating": 4.2,
+      "reviews_count": 819,
+      "tags": [
+        "eco-friendly",
+        "sale",
+        "popular",
+        "new"
       ],
       "warranty_months": 24
+    },
+    {
+      "product_id": "PROD46566",
+      "name": "Phone",
+      "category": "Furniture",
+      "price": 342.63,
+      "stock": 196,
+      "supplier": "Supplier A",
+      "rating": 4.2,
+      "reviews_count": 168,
+      "tags": [
+        "new",
+        "eco-friendly",
+        "sale"
+      ],
+      "warranty_months": 6
+    },
+    {
+      "product_id": "PROD43452",
+      "name": "Battery",
+      "category": "Accessories",
+      "price": 454.16,
+      "stock": 89,
+      "supplier": "Supplier D",
+      "rating": 4.4,
+      "reviews_count": 71,
+      "tags": [
+        "premium",
+        "sale",
+        "new",
+        "popular"
+      ],
+      "warranty_months": 24
+    },
+    {
+      "product_id": "PROD75072",
+      "name": "Phone",
+      "category": "Furniture",
+      "price": 607.01,
+      "stock": 191,
+      "supplier": "Supplier G",
+      "rating": 4.4,
+      "reviews_count": 460,
+      "tags": [
+        "trending",
+        "sale",
+        "eco-friendly",
+        "new"
+      ],
+      "warranty_months": 12
+    },
+    {
+      "product_id": "PROD42985",
+      "name": "Cable",
+      "category": "Accessories",
+      "price": 591.2,
+      "stock": 269,
+      "supplier": "Supplier E",
+      "rating": 3.1,
+      "reviews_count": 380,
+      "tags": [
+        "trending",
+        "sale"
+      ],
+      "warranty_months": 36
+    },
+    {
+      "product_id": "PROD47820",
+      "name": "Printer",
+      "category": "Office Supplies",
+      "price": 411.61,
+      "stock": 466,
+      "supplier": "Supplier F",
+      "rating": 4.3,
+      "reviews_count": 854,
+      "tags": [
+        "eco-friendly",
+        "popular"
+      ],
+      "warranty_months": 36
+    },
+    {
+      "product_id": "PROD45023",
+      "name": "Keyboard",
+      "category": "Electronics",
+      "price": 949.18,
+      "stock": 203,
+      "supplier": "Supplier G",
+      "rating": 4.6,
+      "reviews_count": 72,
+      "tags": [
+        "trending",
+        "eco-friendly"
+      ],
+      "warranty_months": 36
     }
   ]
 }

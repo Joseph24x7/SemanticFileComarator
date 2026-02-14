@@ -547,25 +547,6 @@
       "performance_rating": 4.51
     },
     {
-      "id": 6718,
-      "name": "John Thomas",
-      "email": "user519@example.com",
-      "age": 23,
-      "city": "Detroit",
-      "country": "Mexico",
-      "department": "Legal",
-      "salary": 43270,
-      "is_active": false,
-      "join_date": "2020-10-28",
-      "skills": [
-        "Docker",
-        "AWS",
-        "SQL",
-        "Node.js"
-      ],
-      "performance_rating": 4.56
-    },
-    {
       "id": 4662,
       "name": "Sophia Davis",
       "email": "user167@example.com",
@@ -584,5 +565,6 @@
       ],
       "performance_rating": 4.8
     }
-  ]
+  ],
+  "name": "Amelia Browan"
 }
